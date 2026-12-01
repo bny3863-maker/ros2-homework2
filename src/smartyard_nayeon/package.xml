@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>smartyard_nayeon</name>
+  <version>0.0.1</version>
+  <description>ROS2 Smart Yard Transport System</description>
+  <maintainer email="bny3863@example.com">Baek Nayeon</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>action_msgs</depend>
+  <depend>smartyard_interfaces</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
